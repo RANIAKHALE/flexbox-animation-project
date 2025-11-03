@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #02233a;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: #033955;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* FLEXBOX - CREATURE CARDS */
+.creatures {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    background: #064663;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card h3 {
+    margin: 8px 0;
+}
+
+.card p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.card:hover {
+    transform: scale(1.15) rotate(2deg);
+    background: #0a7ca3;
+}
+
+/* FACTS SECTION */
+.facts {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    gap: 20px;
+}
+
+.box {
+    background: #033047;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%;
+    text-align: center;
+    line-height: 1.4;
+    transition: transform 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+    background: #055a7b;
+}
+
+/* ANIMATION */
+.animation {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.fish {
+    font-size: 60px;
+    animation: moveFish 4s linear infinite;
+}
+
+@keyframes moveFish {
+    0%   { transform: translateX(-120px); }
+    50%  { transform: translateX(120px)  }
+    51%  { transform: translateX(120px)  }
+    100% { transform: translateX(-120px)  }
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #033955;
+    margin-top: 40px;
+}
